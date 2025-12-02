@@ -13,6 +13,6 @@ This section will explain how to properly fetch all product data from Akeneo. Th
 1. [Fetch variants of Product from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-variants-of-Product-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Products with parent"**.
 2. [Fetch parent Product Model from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-parent-Product-Model-from-Akeneo) by running the Incoming **"Akeneo - Product Models without parent"**.
 3. [Fetch children Product Model from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-children-Product-Model-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Product Models with parent"**.
-4. [Fetch Simple Product from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-Simple-Product-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Products without parent"**.
+4. [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-Simple-Products-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Simple products or products without parent"**.
 
 You can make this at once using scheduler in [Automatic fetch product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio).
