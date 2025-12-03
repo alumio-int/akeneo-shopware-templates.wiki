@@ -3,7 +3,7 @@
 In Alumio, go to **"Integrations → Incoming → Akeneo - Fetch - Attributes"**
 
 This incoming will create a task inside Alumio with data structured as Alumio base attribute.
-There some transformer inside this Incoming before to process this family:
+There some transformer inside this Incoming before to process this attribute:
 1. Akeneo - Prepare convert - Labels - To localization.
 2. Akeneo  - Check and fetch - Attribute options.
 3  Akeneo - Convert - Attribute - To Alumio Base Attribute.
