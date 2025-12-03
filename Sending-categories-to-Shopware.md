@@ -11,7 +11,7 @@ The sending in the Outgoing will be processed by the transformer:
 4. Shopware - Check and send - Category.
 
 ### Shopware - Prepare convert - Translations from Alumio Base.
-  * This transformer will preparing Shopware translations from Alumio localization.
+  * This transformer will create Shopware translations from Alumio localization.
 
 ### Shopware - Prepare convert - Category - Parent from Alumio Base Category.
   * This transformer will check the parent and map it into Shopware id.
