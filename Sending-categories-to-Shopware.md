@@ -23,3 +23,6 @@ The sending in the Outgoing will be processed by the transformer:
   * This transformer will check current Shopware category id from previous iteration of this transformer to determine either we need to create or update the category in the Shopware System.
   * Example of creation payload will look like this
 
+<img width="616" height="390" alt="image" src="https://github.com/user-attachments/assets/6092e41c-ecdb-4a2b-8403-a6900ef661da" />
+
+
