@@ -1,0 +1,25 @@
+# Description 
+
+The task that was created through Incoming "Akeneo - Fetch - Categories" will then processed further by the Route "Synchronize Categories - from Akeneo into Shopware" and will be send using this Outgoing.
+
+This Outgoing will transform the Alumio Base Categories into Shopware one and check to create or to update category with the data from this outgoing previous iteration.
+
+The sending in the Outgoing will be processed by the transformer:
+1. Shopware - Prepare convert - Translations from Alumio Base.
+2. Shopware - Prepare convert - Category - Parent from Alumio Base Category.
+3. Shopware - Convert - Category from Alumio Base Category.
+4. Shopware - Check and send - Category.
+
+### Shopware - Prepare convert - Translations from Alumio Base.
+  * This transformer will preparing Shopware translations from Alumio localization.
+
+### Shopware - Prepare convert - Category - Parent from Alumio Base Category.
+  * This transformer will check the parent and map it into Shopware id.
+
+### Shopware - Convert - Category from Alumio Base Category.
+  * This transformer will finally convert Category from Alumio Base into Shopware.
+
+### Shopware - Check and send - Category.
+  * This transformer will check current Shopware category id from previous iteration of this transformer to determine either we need to create or update the category in the Shopware System.
+  * Example of creation payload will look like this
+
