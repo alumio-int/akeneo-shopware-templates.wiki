@@ -4,3 +4,6 @@ To ensure accurate multilingual data synchronization between Akeneo and Shopware
 
 This Incoming would need to be run once before any Sync happened or whenever there a new language added into Shopware system.
 
+<img width="1612" height="852" alt="image" src="https://github.com/user-attachments/assets/8d1f0b7d-1a48-49c7-b991-470951787b2e" />
+
+
