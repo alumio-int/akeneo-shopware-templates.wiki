@@ -17,7 +17,7 @@
 * [Introduction](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Synchronize-Property-Group-or-Custom-Field-from-Akeneo-Attribute)
 * [Fetching attributes from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-attributes-from-Akeneo)
 * [Sending property group or custom field into Shopware](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Sending-property-group-or-custom-field-into-Shopware)
-* [Automatic product types synchronization setup](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Automatic-product-types-synchronization-setup)
+* [Automatic property groups or custom fields synchronization setup](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Automatic-property-groups-or-custom-fields-synchronization-setup)
 
 ### Fetching Product Data from Akeneo to Alumio
 * [Introduction](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-Product-Data-from-Akeneo-to-Alumio)
