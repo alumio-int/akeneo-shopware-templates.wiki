@@ -26,3 +26,14 @@
 * [Fetching children Product Model from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-children-Product-Model-from-Akeneo)
 * [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Fetching-Simple-Products-from-Akeneo)
 * [Automatic fetching complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio)
+
+### Sending Product Data from Alumio to Shopware
+* [Introduction](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Sending-Product-Data-from-Alumio-to-Shopware-%E2%80%90-Route-Setup)
+* [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
+* [Configuring the Incoming: Akeneo - Fetch - Simple products or products without parent](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Configuring-the-Incoming:-Akeneo-Fetch-Simple-Products-or-Product-Without-Parent)
+* [Configuring the Route: Synchronize Products ‐ Akeneo to Shopware](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Shopware)
+* [Configuring the Route: Synchronize Products - Akeneo to Shopware (Simple Product)](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Shopware-Simple-Product)
+
+
+### The Template Export
+* [The Template export](https://github.com/alumio-int/akeneo-shopware-templates/wiki/The-Template-Export)
