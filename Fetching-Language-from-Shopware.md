@@ -6,4 +6,9 @@ This Incoming would need to be run once before any Sync happened or whenever the
 
 <img width="1612" height="852" alt="image" src="https://github.com/user-attachments/assets/8d1f0b7d-1a48-49c7-b991-470951787b2e" />
 
+### Shopware - Fetch - Locale
+* This transformer will fetch Shopware locale for getting the locale code.
+
+### Shopware - Update storage - Locale
+* This transformer will update Alumio storage with Shopware locale id base on the locale code.
 
