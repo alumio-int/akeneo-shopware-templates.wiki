@@ -19,7 +19,7 @@ The Template focuses on using Akeneo and Shopware as target applications with Al
 
 Akeneo v1: https://api.akeneo.com/concepts/products.html 
 
-Alumio v3.102-RC1: https://apidocs.alumio.com/ 
+Alumio v3.103-RC1: https://apidocs.alumio.com/ 
 
 Shopware v6.7: https://developer.shopware.com/docs/concepts/api/
 
