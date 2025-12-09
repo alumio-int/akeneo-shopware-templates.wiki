@@ -29,6 +29,7 @@
 
 ### Sending Product Data from Alumio to Shopware
 * [Introduction](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Sending-Product-Data-from-Alumio-to-Shopware-%E2%80%90-Route-Setup)
+* [Setup Configurations](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Setup-Configurations)
 * [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
 * [Configuring the Incoming: Akeneo - Fetch - Simple products or products without parent](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Configuring-the-Incoming:-Akeneo-Fetch-Simple-Products-or-Product-Without-Parent)
 * [Configuring the Route: Synchronize Products ‐ Akeneo to Shopware](https://github.com/alumio-int/akeneo-shopware-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Shopware)
